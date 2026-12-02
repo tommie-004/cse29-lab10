@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" role="img" aria-labelledby="title desc">
+<title id="title">A little code, a little growth</title>
+<desc id="desc">An original illustration of a terminal window and a small green plant.</desc>
+<rect width="960" height="360" rx="22" fill="#102638"/>
+<rect x="30" y="28" width="900" height="262" rx="14" fill="#132f43" stroke="#35576b" stroke-width="2"/>
+<path d="M30 76H930" stroke="#35576b" stroke-width="2"/>
+<circle cx="57" cy="52" r="7" fill="#fb7185"/><circle cx="82" cy="52" r="7" fill="#fbbf24"/><circle cx="107" cy="52" r="7" fill="#5eead4"/>
+<text x="145" y="59" fill="#b4c9d5" font-family="monospace" font-size="18">tommie@learning-lab</text>
+<g font-family="monospace" font-size="25">
+<text x="60" y="121" fill="#5eead4">$ ./keep-learning</text>
+<text x="60" y="167" fill="#f1f5f9">Write. Build. Debug.</text>
+<text x="60" y="212" fill="#b4c9d5">One small step at a time.</text>
+<text x="60" y="258" fill="#5eead4">&gt; <tspan fill="#fbbf24">_</tspan></text>
+</g>
+<path d="M754 236V127" fill="none" stroke="#5eead4" stroke-width="8" stroke-linecap="round"/>
+<path d="M751 193C706 197 685 164 692 145C727 145 749 160 751 193Z" fill="#34d399"/>
+<path d="M757 165C793 171 821 142 815 122C780 122 762 138 757 165Z" fill="#6ee7b7"/>
+<path d="M752 143C722 139 713 114 725 96C750 104 761 121 752 143Z" fill="#a7f3d0"/>
+<path d="M711 226H795L783 272H723Z" fill="#5eead4"/>
+<path d="M706 226H800" stroke="#b5fff2" stroke-width="9" stroke-linecap="round"/>
+<text x="480" y="330" text-anchor="middle" fill="#a7c4d4" font-family="monospace" font-size="19" letter-spacing="3">GROW A LITTLE EVERY COMMIT</text>
+</svg>
