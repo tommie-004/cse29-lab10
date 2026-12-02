@@ -1,0 +1,7 @@
+title: "Tommie's Lab Notebook"
+description: "Small experiments with C, Unix, and the web."
+theme: jekyll-theme-cayman
+show_downloads: false
+url: "https://tommie-004.github.io"
+baseurl: "/cse29-lab10"
+markdown: kramdown
