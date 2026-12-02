@@ -96,5 +96,3 @@ Escaping a character displays it literally: \*these asterisks are text\*.
 ---
 
 [Back to the homepage](./)
-
-<small>Created for Lab 10 with assistance from OpenAI ChatGPT. The terminal illustration was created for this site.</small>
